@@ -1,2 +1,2 @@
-# -ms-ota-firmware
+# ms-ota-firmware
 Firmware's
